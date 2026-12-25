@@ -7,11 +7,22 @@ body:
     id: description
     attributes:
       label: Description
+      description: What this is about and why it matters, in 2 to 5 sentences.
     validations:
       required: true
   - type: textarea
     id: acceptance-criteria
     attributes:
       label: Acceptance criteria
+      description: What is true when it is done. Anything else that might help goes in the Slopbucket.
+      value: |
+        - [ ] 
+
+        <details>
+        <summary>Slopbucket</summary>
+
+        - 
+
+        </details>
     validations:
       required: true
