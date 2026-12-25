@@ -14,5 +14,15 @@ body:
     id: expected-behaviour
     attributes:
       label: Expected behaviour
+      description: What is true once it is fixed. Logs, screenshots and ideas go in the Slopbucket.
+      value: |
+        - [ ] 
+
+        <details>
+        <summary>Slopbucket</summary>
+
+        - 
+
+        </details>
     validations:
       required: true

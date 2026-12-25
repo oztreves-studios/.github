@@ -1,5 +1,5 @@
 name: Feature
-description: Something that takes several tasks. Each task becomes a sub-issue.
+description: Users get something new or better.
 type: Feature
 projects: ["oztreves-studios/5"]
 body:
@@ -7,18 +7,22 @@ body:
     id: description
     attributes:
       label: Description
-      description: The result you want and the problem it solves, in a few sentences.
+      description: What this is about and why it matters, in 2 to 5 sentences.
     validations:
       required: true
   - type: textarea
     id: acceptance-criteria
     attributes:
       label: Acceptance criteria
-      description: What you can see or check once it is finished.
+      description: What is true when it is done. Anything else that might help goes in the Slopbucket.
+      value: |
+        - [ ] 
+
+        <details>
+        <summary>Slopbucket</summary>
+
+        - 
+
+        </details>
     validations:
       required: true
-  - type: textarea
-    id: questions
-    attributes:
-      label: Open questions
-      description: Anything to settle before it can be built.
