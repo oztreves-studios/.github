@@ -1,0 +1,24 @@
+name: Feature
+description: Something that takes several tasks. Each task becomes a sub-issue.
+type: Feature
+projects: ["oztreves-studios/5"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: The result you want and the problem it solves, in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: What you can see or check once it is finished.
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open questions
+      description: Anything to settle before it can be built.
